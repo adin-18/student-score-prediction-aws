@@ -50,7 +50,7 @@ python application.py
 Then open `http://localhost:5000` in your browser.
 
 ## Project structure
-
+```plaintext
 ├── src/
 │   ├── components/
 │   │   ├── data_ingestion.py
@@ -68,6 +68,8 @@ Then open `http://localhost:5000` in your browser.
 ├── templates/
 ├── application.py
 └── requirements.txt
+```
+
 
 ## Dataset
 Uses the Students Performance in Exams dataset. Features include gender, race/ethnicity, parental level of education, lunch type, test preparation course, reading score, and writing score.
