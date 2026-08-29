@@ -32,7 +32,7 @@ All models were benchmarked on the same test set. Linear Regression achieved the
 ## Deployment
 
 - Deployed to **AWS Elastic Beanstalk** using `.ebextensions` for environment configuration
-- **AWS CodePipeline** connected to the GitHub repo — any push triggers an automatic redeploy
+- **AWS CodePipeline** connected to the GitHub repo; any push triggers an automatic redeploy
 - Takes the model from raw data to a live, auto-updating web application
 
 ## Tech stack
