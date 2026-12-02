@@ -86,6 +86,11 @@ class ModelTrainer:
 
             model_report:dict=evaluate_models(X_train=X_train,y_train=y_train,X_test=X_test,y_test=y_test,
                                              models=models,param=params)
+
+            print("\n Model R² Scores ")
+            for model_name, score in sorted(model_report.items(), key=lambda x: x[1], reverse=True):
+                print(f"{model_name:<25} {round(score, 4)}")
+            print("-----\n")
             
             ## To get best model score from dict
             best_model_score = max(sorted(model_report.values()))
